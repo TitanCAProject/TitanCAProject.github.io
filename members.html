@@ -4,157 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>TITAN Members</title>
-<style>
-body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    line-height: 1.6;
-    background-color: #fff;
-    color: #222;
-}
-header {
-    background-color: #f5f5f5;
-    padding: 1em 2em;
-    border-bottom: 1px solid #ddd;
-    text-align: center;
-}
-nav {
-margin-top: 0.5em;
-}
-
-nav a {
-    margin-right: 20px;
-    text-decoration: none;
-    color: #0366d6;
-    font-weight: 500;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-main {
-    max-width: 800px;
-    margin: 2em auto;
-    padding: 0 1em;
-}
-h2 {
-    border-bottom: 1px solid #eee;
-    padding-bottom: 0.3em;
-    margin-top: 0;
-}
-ul {
-    list-style-type: disc;
-    padding-left: 1.5em;
-}
-li {
-    margin-bottom: 0.5em;
-}
-footer {
-    text-align: center;
-    font-size: 0.9em;
-    color: #999;
-    margin-top: 3em;
-    padding: 1em;
-    border-top: 1px solid #eee;
-}
-
-a {
-    color: #0366d6;
-    text-decoration: none;
-    transition: color 0.2s ease, text-decoration 0.2s ease;
-}
-
-a:hover {
-    color: #0050aa;
-    text-decoration: underline;
-}
-
-body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    line-height: 1.6;
-    background-color: #fff;
-    color: #222;
-}
-
-header {
-    background-color: #f5f5f5;
-    padding: 1em 2em;
-    border-bottom: 1px solid #ddd;
-    text-align: center;
-}
-
-nav {
-    margin-top: 0.5em;
-}
-
-nav a {
-    margin-right: 20px;
-    text-decoration: none;
-    color: #0366d6;
-    font-weight: 500;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-main {
-    max-width: 900px;
-    margin: 2em auto;
-    padding: 0 1em;
-}
-
-h2 {
-    border-bottom: 2px solid #eee;
-    padding-bottom: 0.4em;
-    margin-top: 2em;
-    color: #222;
-}
-
-h3, h4 {
-    margin-top: 1.5em;
-    margin-bottom: 0.5em;
-    color: #333;
-}
-
-ul {
-    list-style-type: disc;
-    padding-left: 1.5em;
-    margin-bottom: 1.5em;
-}
-
-li {
-    margin-bottom: 0.6em;
-}
-
-a {
-    color: #0366d6;
-    text-decoration: none;
-    font-weight: 500;
-}
-
-a:hover {
-    color: #0050aa;
-    text-decoration: underline;
-}
-
-footer {
-    text-align: center;
-    font-size: 0.9em;
-    color: #999;
-    margin-top: 3em;
-    padding: 1em;
-    border-top: 1px solid #eee;
-}
-
-.role {
-    font-style: italic;
-    color: #555;
-}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-18XWM687MH"></script>
@@ -165,24 +15,28 @@ gtag('js', new Date());
 
 gtag('config', 'G-18XWM687MH');
 </script>
-<body>
+<body class="page-members">
+<a class="skip-link" href="#main-content">Skip to content</a>
 
 <header>
-    <h1>TITAN Project: Members</h1>
-    <nav>
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="TITAN home"><span class="brand-mark" aria-hidden="true">T</span><span class="brand-name">TITAN</span><span class="brand-description">Software security research</span></a>
+    <h1>Our people</h1>
+    <nav aria-label="Main navigation">
     <a href="index.html">About</a>
     <a href="phase1.html">Phase 1</a>
     <a href="papers.html">Papers</a>
     <a href="cves.html">CVEs</a>
     <a href="tools.html">Tools</a>
-    <a href="members.html">Members</a>
+    <a href="members.html" aria-current="page">Members</a>
     <a href="gallery.html">Gallery</a>
     </nav>
+  </div>
 </header>
 
-<main>
+<main id="main-content">
     <h2>Current Members</h2>
-    <h3><img src="assets/govtech-logo.png" alt="GovTech" style="height: 3em; vertical-align: middle; margin-right: 0.4em;">GovTech Team</h3>
+    <h3><img src="assets/govtech-logo.png" alt="GovTech">GovTech Team</h3>
     <ul>
     <li><a href="https://www.linkedin.com/in/ronghwa/" target="_blank">Rong Hwa Chong</a> <span class="role">Senior Director of Cybersecurity Engineering</span></li>
     <li><a href="https://www.linkedin.com/in/leowwb" target="_blank">Wen Bin Leow</a> <span class="role">Cybersecurity Engineer</span></li>
@@ -190,7 +44,7 @@ gtag('config', 'G-18XWM687MH');
     </ul>
 
     <h3>
-        <img src="assets/smu-logo.png" alt="SMU" style="height: 3em; vertical-align: middle; margin-right: 0.4em;">
+        <img src="assets/smu-logo.png" alt="SMU">
         SMU Team
     </h3>
     
@@ -204,7 +58,7 @@ gtag('config', 'G-18XWM687MH');
 
     <h4>Collaborators</h4>
     <ul>
-    <li><a href="https://www.linkedin.com/in/happygirlzt/" target="_blank">Ting Zhang</a> <span class="role">Lecturer at Monash University</span><br><strong>Day-to-day Research Lead</strong></li>
+    <li><a href="https://www.linkedin.com/in/happygirlzt/" target="_blank">Ting Zhang</a> <span class="role">Lecturer at Monash University</span><span class="project-role">Day-to-day Research Lead</span></li>
     <li><a href="https://www.linkedin.com/in/kanghj/" target="_blank">Hong Jin Kang</a> <span class="role">Lecturer at University of Sydney</span></li>
     <li><a href="https://www.linkedin.com/in/thanhlecong/" target="_blank">Cong Thanh Le</a> <span class="role">Assistant Professor at Singapore University of Technology and Design</span></li>
     </ul>
@@ -216,7 +70,7 @@ gtag('config', 'G-18XWM687MH');
     <li><a href="https://www.linkedin.com/in/ruixiang-qian-4bb026375/" target="_blank">Ruixiang Qian</a></li>
     </ul>
 
-    <h4>Research Engineer</h2>
+    <h4>Research Engineer</h4>
     <ul>
         <li><a href="https://www.linkedin.com/in/ngoc-tan-bui-129031257/" target="_blank">Tan Bui</a></li>
         <li><a href="https://vn.linkedin.com/in/huuhungn" target="_blank">Huu Hung Nguyen</a></li>
@@ -231,7 +85,7 @@ gtag('config', 'G-18XWM687MH');
         <li><a href="https://linkedin.com/in/alifiarahmah" target="_blank">Alifia Rahmah</a></li>
     </ul>
 
-    <h4>Visiting PhD Student</h2>
+    <h4>Visiting PhD Student</h4>
     <ul>
         <li><a href="https://www.linkedin.com/in/%E8%89%BA%E6%AC%A3-%E6%9D%A8-93685b171/" target="_blank">Yixin Yang</a></li>
         <li><a href="https://www.linkedin.com/in/zhaorui-yang-4509311aa/" target="_blank">Zhaorui Yang</a></li>

@@ -4,145 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>TITAN Project: Phase 2</title>
-  <style>
-    body {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        margin: 0;
-        padding: 0;
-        line-height: 1.6;
-        background-color: #fff;
-        color: #222;
-      }
-      header {
-        background-color: #f5f5f5;
-        padding: 1em 2em;
-        border-bottom: 1px solid #ddd;
-        text-align: center;
-      }
-    nav {
-      margin-top: 0.5em;
-    }
-
-    nav a {
-        margin-right: 20px;
-        text-decoration: none;
-        color: #0366d6;
-        font-weight: 500;
-      }
-
-      nav a:hover {
-        text-decoration: underline;
-      }
-      main {
-        max-width: 800px;
-        margin: 2em auto;
-        padding: 0 1em;
-      }
-      h2 {
-        border-bottom: 1px solid #eee;
-        padding-bottom: 0.3em;
-        margin-top: 0;
-      }
-
-    .pillar {
-      margin-bottom: 2em;
-    }
-
-    .pillar-icon {
-      font-size: 1.5em;
-      margin-right: 0.5em;
-    }
-
-    footer {
-      text-align: center;
-      font-size: 0.9em;
-      color: #999;
-      margin-top: 3em;
-      padding: 1em;
-      border-top: 1px solid #eee;
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-      background-color: #fff;
-      color: #222;
-    }
-
-    header {
-      background-color: #f5f5f5;
-      padding: 1em 2em;
-      border-bottom: 1px solid #ddd;
-      text-align: center;
-    }
-
-    nav {
-      margin-top: 0.5em;
-    }
-
-    nav a {
-      margin-right: 20px;
-      text-decoration: none;
-      color: #0366d6;
-      font-weight: 500;
-    }
-
-    nav a:hover {
-      color: #0050aa;
-      text-decoration: underline;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 2em auto;
-      padding: 0 1em;
-    }
-
-    h2 {
-      border-bottom: 2px solid #eee;
-      padding-bottom: 0.4em;
-      margin-top: 2em;
-      color: #222;
-    }
-
-    h3, h4 {
-      margin-top: 1.5em;
-      margin-bottom: 0.5em;
-      color: #333;
-    }
-
-    ul {
-      list-style-type: disc;
-      padding-left: 1.5em;
-      margin-bottom: 1.5em;
-    }
-
-    li {
-      margin-bottom: 0.6em;
-    }
-
-    a {
-      color: #0366d6;
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    a:hover {
-      color: #0050aa;
-      text-decoration: underline;
-    }
-
-    footer {
-      text-align: center;
-      font-size: 0.9em;
-      color: #999;
-      margin-top: 3em;
-      padding: 1em;
-      border-top: 1px solid #eee;
-    }
-
-  </style>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-18XWM687MH"></script>
@@ -152,12 +14,15 @@
   gtag('js', new Date());
   gtag('config', 'G-18XWM687MH');
 </script>
-<body>
+<body class="page-overview">
+<a class="skip-link" href="#main-content">Skip to content</a>
 
   <header>
-    <h1>TITAN Project: Phase 2</h1>
-    <nav>
-      <a href="index.html">About</a>
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="TITAN home"><span class="brand-mark" aria-hidden="true">T</span><span class="brand-name">TITAN</span><span class="brand-description">Software security research</span></a>
+    <h1>Phase 2</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">About</a>
       <a href="phase1.html">Phase 1</a>
       <a href="papers.html">Papers</a>
       <a href="cves.html">CVEs</a>
@@ -165,9 +30,10 @@
       <a href="members.html">Members</a>
       <a href="gallery.html">Gallery</a>
     </nav>
-  </header>
+    </div>
+</header>
 
-  <main>
+  <main id="main-content">
     <p>
       <strong>TITAN Phase 2</strong> (started March 1, 2026) is a continued collaboration between
       <strong>Singapore Management University</strong> (Center for Research on Intelligent Software Engineering)
@@ -180,39 +46,41 @@
       organized around four key pillars:
     </p>
 
+    <div class="pillar-grid">
     <div class="pillar">
-      <h3>🔍 Analysis</h3>
+      <h3>Analysis</h3>
       <p>Develop advanced static analysis techniques augmented by LLMs to construct and enrich Code Property Graphs (CPGs), capturing interprocedural context and semantic relationships across complex codebases.</p>
     </div>
 
     <div class="pillar">
-      <h3>🕵️ Detection</h3>
+      <h3>Detection</h3>
       <p>Leverage agentic LLMs and Graph Neural Networks to perform interprocedural vulnerability detection and rapid triage, enabling accurate and scalable identification of security flaws in real-world software.</p>
     </div>
 
     <div class="pillar">
-      <h3>💊 Remediation</h3>
+      <h3>Remediation</h3>
       <p>Automate the remediation workflow through fine-grained CWE classification, LLM-driven patch generation, and structured vulnerability report generation to support developers in resolving detected issues efficiently.</p>
     </div>
 
     <div class="pillar">
-      <h3>🚀 Operations</h3>
+      <h3>Operations</h3>
       <p>Integrate the end-to-end system into developer workflows and production environments through robust CI/CD integration and MLOps infrastructure, ensuring reliable and maintainable deployment at scale.</p>
     </div>
 
-    <div class="pillar">
-      <h3>🖼 TITAN Phase 2 Architecture</h3>
+    </div>
+
+    <div class="pillar architecture">
+      <h3>TITAN Phase 2 Architecture</h3>
       <p>The overall system architecture of TITAN Phase 2, illustrating the pipeline from interprocedural analysis through detection, remediation, and operational integration:</p>
       <div style="text-align: center;">
         <img src="assets/titan2.png"
-            alt="TITAN Phase 2 Architecture Diagram"
-            style="max-width: 80%; height: auto; border: 1px solid #ccc; padding: 8px; background: #FFFFFF;" />
+            alt="TITAN Phase 2 Architecture Diagram" />
       </div>
     </div>
 
   </main>
 
-  <footer style="text-align: center; padding: 1em 0; background-color: #f8f8f8; font-size: 0.9em; color: #555;">
+  <footer>
     &copy; 2026 TITAN Project
   </footer>
 
